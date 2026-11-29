@@ -52,5 +52,5 @@ try {
         console.log(await spawnProcess('git', ['push', '--no-verify'], repository))
     }
 } catch (error) {
-    core.setFailed(error.message)
+    core.setFailed(error instanceof Error ? error.message : String(error))
 }

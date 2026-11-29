@@ -31,7 +31,7 @@ jobs:
           [ $(git status -s -uno | wc -l | bc ) != "0" ] && exit 1 || echo OK
 
       - name: Checkout test-action
-        uses: actions/checkout@v5 # was v3
+        uses: actions/checkout@v7
         with:
           ref: test-action # branch name
           path: test-action-dir # checkout path
